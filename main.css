@@ -47,8 +47,10 @@ h2 {
     padding: 10px;
     border: 1px solid #ccc;
     border-radius: 5px;
+    font-size: 16px; /* Adicionei uma linha para melhorar a legibilidade */
 }
 
+/* Melhoria no botão */
 .container button {
     background-color: #007bff;
     color: white;
@@ -57,8 +59,15 @@ h2 {
     cursor: pointer;
     font-weight: bold;
     display: inline-block;
+    border-radius: 5px; /* Botão com borda arredondada */
+    transition: background-color 0.3s ease; /* Transição suave para hover */
+}
+
+.container button:hover {
+    background-color: #0056b3; /* Alteração de cor no hover */
 }
 
 .error {
-    color: red
+    color: red;
+    font-size: 14px; /* Melhorando a visibilidade da mensagem de erro */
 }
