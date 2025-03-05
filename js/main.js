@@ -1,35 +1,39 @@
-$('#telefone').mascara('(00) 00000-0000', {
+// Correção para máscara do telefone
+$('#telefone').mask('(00) 00000-0000', {
     placeholder: '(DDD) 12345-6789'
-})
+});
 
-$('#cpf').mascara('000.000.000-00', {
+// Correção para máscara do CPF
+$('#cpf').mask('000.000.000-00', {
     placeholder: '123.456.789-00'
-})
+});
 
-$('#cep').mascara('00000-000', {
+// Correção para máscara do CEP
+$('#cep').mask('00000-000', {
     placeholder: '012345-678'
-})
+});
 
+// Validação do formulário
 $('form').validate({
     rules: {
         nome: {
-            requerido: true
+            required: true // Erro: "requerido" está errado, o correto é "required"
         },
         email: {
-            requerido: true,
+            required: true, // Erro: "requerido" está errado, o correto é "required"
             email: true
         },
         telefone: {
-            requerido: true
+            required: true // Erro: "requerido" está errado, o correto é "required"
         },
         endereco: {
-            requerido: true
+            required: true // Erro: "requerido" está errado, o correto é "required"
         },
         cep: {
-            requerido: true
+            required: true // Erro: "requerido" está errado, o correto é "required"
         },
         cpf: {
-            requerido: true
+            required: true // Erro: "requerido" está errado, o correto é "required"
         },
     },
     submitHandler: function (form) {
@@ -39,4 +43,4 @@ $('form').validate({
     invalidHandler: function (form, validator) {
         alert("Por favor, preencha os campos para prosseguir com a compra!");
     }
-})
+});
